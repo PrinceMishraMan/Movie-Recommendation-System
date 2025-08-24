@@ -3,8 +3,8 @@ import joblib
 
 app = Flask(__name__)
 
-movies = joblib.load(open('C:\\Users\\princ\\Downloads\\Programs\\pythonProject1\\movies_list.joblib', 'rb'))
-similarity = joblib.load(open('C:\\Users\\princ\\Downloads\\Programs\\pythonProject1\\similarity.joblib', 'rb'))
+movies = joblib.load(open('movies_list.joblib', 'rb'))
+similarity = joblib.load(open('similarity.joblib', 'rb'))
 
 @app.route('/')
 def home():
